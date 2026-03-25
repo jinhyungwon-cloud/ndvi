@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.log
+L3A_*/
+남한산성/
+*.ini
